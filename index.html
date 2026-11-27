@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Bildformat–Röd panda</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+      line-height: 1.5;
+      background-color: #f7f7f7;
+      color: #222;
+    }
+    section {
+      background: white;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+    }
+    .bildrad {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .bildkort {
+      border: 1px solid #ddd;
+      padding: 12px;
+      border-radius: 6px;
+      background: #fafafa;
+    }
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bildformat-Röd panda</h1>
+  <p>Av: Adam Ekström</p>
+
+  <section>
+    <h2>Metod för konvertering av bilder</h2>
+    <p>
+      Jag laddade ner en stor originalbild av en röd panda (över 2000x1000 pixlar) och använde
+      programmet GIMP för att beskära bilden till rätt form (2:1 och 1:1), ändrade pixelstorlek
+      med verktyget Skala bild och sedan exporterade bilderna i formaten JPEG, PNG och WebP.
+      För de optimerade bilderna sänkte jag kvaliteten till ungefär 70 och tog bort osynlig metadata. (skillnade inför ögat är nästan oskilljbart)
+    </p>
+  </section>
+
+  <section>
+    <h2>Storlek 1 100x100</h2>
+    <div class="bildrad">
+      <div class="bildkort">
+        <img src="bilder/panda-100.jpg" alt="Röd panda 100x100 JPEG">
+        <p><strong>Format:</strong> JPEG (kvalitet 95)<br><strong>Storlek:</strong> 6,06 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-100.png" alt="Röd panda 100x100 PNG">
+        <p><strong>Format:</strong> PNG<br><strong>Storlek:</strong> 22,1 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-100.webp" alt="Röd panda 100x100 WebP">
+        <p><strong>Format:</strong> WebP<br><strong>Storlek:</strong> 3,91 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-100-optimerad.jpg" alt="Röd panda 100x100 optimerad">
+        <p><strong>Format:</strong> JPEG optimerad (kvalitet 70)<br><strong>Storlek:</strong> 3,3 KB</p>
+      </div>
+    </div>
+    <p><strong>Jämförelse:</strong> Skillnaden är oskilljbart pg av att vid 100 pixel är bilden så liten att ögat märker inte skillnaden. Om du zoomar in blir det pixilerat oavset metod. därför är JPEG med en minskad kvalitet bäst, den sparar utrymme men behåller kvalitetn som ögat kan see och förstå.</p>
+  </section>
+
+  <section>
+    <h2>Storlek 2 500x500</h2>
+    <div class="bildrad">
+      <div class="bildkort">
+        <img src="bilder/panda-500.jpg" alt="Röd panda 500x500 JPEG">
+        <p><strong>Format:</strong> JPEG (kvalitet 95)<br><strong>Storlek:</strong> 104 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-500.png" alt="Röd panda 500x500 PNG">
+        <p><strong>Format:</strong> PNG<br><strong>Storlek:</strong> 388 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-500.webp" alt="Röd panda 500x500 WebP">
+        <p><strong>Format:</strong> WebP<br><strong>Storlek:</strong> 44,2 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-500-optimerad.jpg" alt="Röd panda 500x500 optimerad">
+        <p><strong>Format:</strong> JPEG optimerad (kvalitet 70)<br><strong>Storlek:</strong> 36,1 KB</p>
+      </div>
+    </div>
+    <p><strong>Jämförelse:</strong> Skillnaden är nästan oskilljbart pg av att vid 500 pixel är bilden så liten att ögat märker inte skillnaden. Om du zoomar in blir det pixilerat oavset metod. därför är JPEG med en minskad kvalitet bäst, den sparar utrymme men behåller kvalitetn som ögat kan see och förstå..</p>
+  </section>
+
+  <section>
+    <h2>Storlek 3 2000x1000</h2>
+    <div class="bildrad">
+      <div class="bildkort">
+        <img src="bilder/panda-2000.jpg" alt="Röd panda 2000x1000 JPEG">
+        <p><strong>Format:</strong> JPEG (kvalitet 95)<br><strong>Storlek:</strong> 544 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-2000.png" alt="Röd panda 2000x1000 PNG">
+        <p><strong>Format:</strong> PNG<br><strong>Storlek:</strong> 2,11 mb</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-2000.webp" alt="Röd panda 2000x1000 WebP">
+        <p><strong>Format:</strong> WebP<br><strong>Storlek:</strong> 193 KB</p>
+      </div>
+      <div class="bildkort">
+        <img src="bilder/panda-2000-optimerad.jpg" alt="Röd panda 2000x1000 optimerad">
+        <p><strong>Format:</strong> JPEG optimerad (kvalitet 70)<br><strong>Storlek:</strong> 174 KB</p>
+      </div>
+    </div>
+    <p><strong>Jämförelse:</strong> skärpan är nästan identisk med väldigt minimala skillnader i kvalitet som du bara märker igentligen ifall du har en bättre pi skärm (jag har en bättre skärm hemma så jag vet). utrymme skillnaden är enorm med PNG med en storlek av 2,11 mb medans den minsta som är optimerad är 174 kb. en enorm skillnad. den optimerade variantent är bäst för att den sparar uttryme och har ingen skillnad mellan bilderna i kvalitet om du inte har en 4k skärm vilket är gansla sällsynt.</p>
+  </section>
+
+  <section>
+    <h2>Fördelar och nackdelar med bildformaten</h2>
+    <ul>
+        <li><strong>JPEG:</strong> Fungerar i nästan alla program och webbläsare och passar bäst till fotografier. Nackdelen är att formatet kastar bort små detaljer för att krympa filen och inte klarar genomskinlig bakgrund.</li>
+        <li><strong>PNG:</strong> Behåller varje pixel exakt som den är, klarar genomskinlig bakgrund och fungerar i nästan alla program och webbläsare. Det passar bäst till loggor, text och grafik, men är mindre lämpligt för stora fotografier eftersom filerna blir tunga.</li>
+        <li><strong>WebP:</strong> Passar bäst till fotografier och klarar dessutom genomskinlig bakgrund. Nackdelen är att formatet ibland inte går att öppna i väldigt gamla program.</li>
+    </ul>
+  </section>
+
+</body>
+</html>
